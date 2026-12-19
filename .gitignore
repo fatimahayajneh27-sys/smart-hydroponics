@@ -1,0 +1,24 @@
+# Local secrets & credentials
+config/secrets.h
+secrets.h
+*.secret
+
+# Arduino / ESP32 build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.eep
+*.lss
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
