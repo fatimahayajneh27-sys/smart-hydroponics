@@ -37,7 +37,7 @@ smart-hydroponics/
 | Prototype Overview 1 | ![HydroSmart Prototype 1](docs/prototype-overview1.jpg) |
 | Prototype Overview 2 | ![HydroSmart Prototype 2](docs/prototype-overview2.jpeg) |
 | Sensors & OLED Displays | ![Sensors and OLED](docs/sensors-oled.jpg) |
-| Walkthrough Video | [Watch Demo on YouTube](YOUR_YOUTUBE_LINK) |
+| Walkthrough Video | [Watch Demo on YouTube](https://youtube.com/shorts/Nmr2veJIP9k?feature=share) |
 
 ## Hardware & Blynk Mapping
 
